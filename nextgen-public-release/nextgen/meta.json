@@ -1,0 +1,11 @@
+{
+    "schemaVersion": 1,
+    "hotfixesFormat": null,
+    "versions": [
+      {
+        "id": "2026.3.2",
+        "releasedAt": 1726855200000,
+        "updateType": "public-channel"
+      }
+    ]
+  }
